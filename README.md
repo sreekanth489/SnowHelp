@@ -38,17 +38,11 @@ A cross-platform mobile app (iOS & Android) that connects people who need snow c
    npm install
    ```
 
-3. Configure Firebase — open `firebaseConfig.ts` and replace the placeholder values with your Firebase project config:
-   ```typescript
-   const firebaseConfig = {
-     apiKey: 'YOUR_API_KEY',
-     authDomain: 'YOUR_PROJECT.firebaseapp.com',
-     projectId: 'YOUR_PROJECT_ID',
-     storageBucket: 'YOUR_PROJECT.appspot.com',
-     messagingSenderId: 'YOUR_SENDER_ID',
-     appId: 'YOUR_APP_ID',
-   };
+3. Configure Firebase — copy the example config and fill in your values:
+   ```bash
+   cp firebaseConfig.example.ts firebaseConfig.ts
    ```
+   Then open `firebaseConfig.ts` and replace the placeholders with your Firebase project config from the Firebase Console (Project Settings > Your apps).
 
 4. Start the development server:
    ```bash

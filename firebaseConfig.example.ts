@@ -3,14 +3,16 @@ import { getAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 import { getStorage } from 'firebase/storage';
 
-// TODO: Replace with your Firebase project config from Firebase Console
+// Copy this file to firebaseConfig.ts and fill in your Firebase project values
+// from https://console.firebase.google.com > Project Settings > Your apps
 const firebaseConfig = {
   apiKey: 'YOUR_API_KEY',
   authDomain: 'YOUR_PROJECT.firebaseapp.com',
   projectId: 'YOUR_PROJECT_ID',
-  storageBucket: 'YOUR_PROJECT.appspot.com',
+  storageBucket: 'YOUR_PROJECT.firebasestorage.app',
   messagingSenderId: 'YOUR_SENDER_ID',
   appId: 'YOUR_APP_ID',
+  measurementId: 'YOUR_MEASUREMENT_ID',
 };
 
 const app = initializeApp(firebaseConfig);
